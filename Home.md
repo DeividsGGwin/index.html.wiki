@@ -1,0 +1,1 @@
+Sveiks index.html wiki!
